@@ -39,3 +39,4 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           password: ${{ secrets.PASSWOR_USER }}
           port: ${{ secrets.VPS_PORT }}
+          script: echo "Conexion SSH exitosa" && docker --version
