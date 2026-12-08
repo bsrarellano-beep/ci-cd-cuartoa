@@ -39,6 +39,7 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           password: ${{ secrets.PASSWORD_USER }}
           port: 2222
+          use_insecure_cipher: true
           timeout: 30s
           command_timeout: 60s
           script: |
