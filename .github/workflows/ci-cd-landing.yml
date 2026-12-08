@@ -32,11 +32,13 @@ jobs:
       - name: Subir la imagen, publicar la imagen creada
         run: docker push ghcr.io/bsrarellano-beep/ci-cd-cuartoa:1.0.0
 
-      - name: Probrar conexion ssh
+      - name: Probar conexion SSH
         uses: appleboy/ssh-action@v1
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
-          password: ${{ secrets.PASSWOR_USER }}
-          port: ${{ secrets.VPS_PORT }}
-          script: echo "Conexion SSH exitosa" && docker --version
+          password: ${{ secrets.PASSWORD_USER }}
+          port: 22
+          script: |
+            echo "Conexion SSH exitosa"
+            docker --version
