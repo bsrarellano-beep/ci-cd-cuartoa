@@ -30,20 +30,20 @@ HTML_TEMPLATE = '''
         <div class="logo">DevOps Flask</div>
         <nav>
             <a href="#inicio">Inicio</a>
-            <a href="#caracteristicas">Características</a>
+            <a href="#caracteristicas">CaracterÃ­sticas</a>
         </nav>
     </header>
     <section class="hero" id="inicio">
-        <h1>Despliegue Rápido con Flask y CI/CD</h1>
-        <p>Aplicación web en Python lista para contenedores e integración continua.</p>
+        <h1>Despliegue RÃ¡pido con Flask y CI/CD</h1>
+        <p>AplicaciÃ³n web en Python lista para contenedores e integraciÃ³n continua.</p>
         <a href="#caracteristicas" class="btn">Explorar Proyecto</a>
     </section>
     <section class="features" id="caracteristicas">
-        <div class="card"><h3>Un Solo Archivo</h3><p>Lógica del servidor y diseño HTML/CSS integrados.</p></div>
+        <div class="card"><h3>Un Solo Archivo</h3><p>LÃ³gica del servidor y diseÃ±o HTML/CSS integrados.</p></div>
         <div class="card"><h3>Listo para CI/CD</h3><p>Estructura limpia para pipelines automatizados.</p></div>
         <div class="card"><h3>Puerto 5000 Activo</h3><p>Configurado para entorno local o Docker.</p></div>
     </section>
-    <footer><p>Ejecutándose en Flask &bull; Puerto 5000</p></footer>
+    <footer><p>EjecutÃ¡ndose en Flask &bull; Puerto 5000</p></footer>
 </body>
 </html>
 '''
